@@ -1,0 +1,12 @@
+data/
+cache/
+cache_val/
+results_val/
+bio_cache/
+bio_kinase/bio_cache/
+__pycache__/
+*.pth
+*.pt
+*.npz
+*.rejected
+run_log*.txt
